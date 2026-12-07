@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Музейный ход</title>
+    <script type="module" src="/js/lobby/lobby.js"></script>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/img/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+</head>
+<body>
+    <div class="head_block main_menu">
+        <div class="title main_design">
+            <h3>Настольная игра</h3>
+            <h1>"Музейный ход"</h1>
+            <h3>Нижний Новгород - НТИТП</h3>
+        </div>
+        <button type="button" id="connect_btn" class="main_design">Присоединиться</button>
+    </div>
+    <div class="foot_block main_menu">
+        <button type="button" id="changePos_btn" class="main_design">
+            <img src="/img/icon_refresh.png" alt="Сменить локацию">
+        </button>
+        <button type="button" id="credits_btn" class="main_design">
+            <img src="/img/icon_person.png" alt="Сведения" id="multi-use_btn">
+        </button>
+    </div>
+    <div id="blackscreen"></div>
+    <div id="map"></div>
+    <div id="credits" class="main_design">
+        <h2>Настольная игра-викторина, где вы должны кидать кубик чтобы идти по маршруту и отвечать на вопросы, чтобы получить бонус или не получить проклятие</h2>
+        <h3>Конкурсный проект "Музейный ход" разработан студентом НТИТП группы 24-ИС-25 Сухорук Кириллом<br>Преподаватель: Янко Татьяна Юрьевна</h3>
+    </div>
+    <div id="waiting" class="main_design">
+        <img src="/img/icon_refresh.png" alt="Ожидание" id="waiting_img">
+        <h3>Подготовка...</h3>
+    </div>
+    <button type="button" id="decline_btn" class="main_design">
+        <img src="/img/icon_close.png" alt="Отмена">
+    </button>
+</body>
+</html>
